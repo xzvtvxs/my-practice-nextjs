@@ -1,0 +1,12 @@
+.apple {
+  padding: 12px 14px;
+  border: 1px solid #f0dfb8;
+  border-radius: 12px;
+  background: linear-gradient(180deg, #fff9ee, #fff3da);
+}
+
+.label {
+  margin: 0;
+  font-weight: 700;
+  color: #8a4b07;
+}

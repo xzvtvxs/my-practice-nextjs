@@ -1,0 +1,12 @@
+.userInfo {
+  padding: 12px 14px;
+  border-radius: 12px;
+  border: 1px dashed color-mix(in srgb, var(--primary, #1d4ed8) 45%, #ffffff);
+  background: color-mix(in srgb, var(--primary, #1d4ed8) 7%, #ffffff);
+}
+
+.label {
+  margin: 0;
+  font-weight: 600;
+  color: var(--text, #1f2937);
+}

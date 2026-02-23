@@ -1,0 +1,12 @@
+.peare {
+  padding: 12px 14px;
+  border: 1px solid #d7efcb;
+  border-radius: 12px;
+  background: linear-gradient(180deg, #f6fff0, #eaffda);
+}
+
+.label {
+  margin: 0;
+  font-weight: 700;
+  color: #3f6212;
+}

@@ -1,0 +1,12 @@
+.peach {
+  padding: 12px 14px;
+  border: 1px solid #f8cdd5;
+  border-radius: 12px;
+  background: linear-gradient(180deg, #fff4f6, #ffe8ed);
+}
+
+.label {
+  margin: 0;
+  font-weight: 700;
+  color: #9f1239;
+}

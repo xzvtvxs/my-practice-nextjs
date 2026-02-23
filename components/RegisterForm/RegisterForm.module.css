@@ -1,0 +1,51 @@
+.registerForm {
+  padding: 14px;
+  border: 1px solid var(--line, #dbe3ee);
+  border-radius: 14px;
+  background: var(--surface, #ffffff);
+}
+
+.form {
+  display: grid;
+  gap: 10px;
+}
+
+.input {
+  width: 100%;
+  border: 1px solid #cfd7e4;
+  border-radius: 10px;
+  padding: 10px 12px;
+  font: inherit;
+  color: var(--text, #1f2937);
+  background: #ffffff;
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.input::placeholder {
+  color: var(--muted, #6b7280);
+}
+
+.input:focus {
+  border-color: var(--primary, #1d4ed8);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--primary, #1d4ed8) 24%, #ffffff);
+}
+
+.button {
+  border: 1px solid var(--primary, #1d4ed8);
+  border-radius: 10px;
+  padding: 10px 12px;
+  background: var(--primary, #1d4ed8);
+  color: #ffffff;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.12s ease, filter 0.2s ease;
+}
+
+.button:hover {
+  filter: brightness(0.95);
+}
+
+.button:active {
+  transform: translateY(1px);
+}
